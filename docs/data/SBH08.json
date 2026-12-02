@@ -2,7 +2,7 @@
   "zone": "SBH08",
   "negeri": "Sabah",
   "daerah": "Pensiangan, Keningau, Tambunan, Nabawan, Bahagian Pendalaman (Atas)",
-  "generatedAt": "2026-12-01T08:38:22.861Z",
+  "generatedAt": "2026-12-02T15:14:24.671Z",
   "source": "JAKIM e-solat (https://www.e-solat.gov.my)",
   "year": "2026",
   "prayerTimes": [
@@ -1113,7 +1113,7 @@
     {
       "date": "2026-04-03",
       "hijri": "1447-10-14",
-      "imsak": "15:20",
+      "imsak": "16:54",
       "fajr": "05:04",
       "syuruk": "06:13",
       "dhuha": "06:41",
